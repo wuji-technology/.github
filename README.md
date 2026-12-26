@@ -14,6 +14,9 @@ Centralized GitHub configuration repository for [wuji-technology](https://github
 ```text
 ├── profile/
 │   └── README.md
+├── scripts/
+│   └── update_release_notes.py
+├── CLAUDE.md
 └── README.md
 ```
 
@@ -22,6 +25,8 @@ Centralized GitHub configuration repository for [wuji-technology](https://github
 | Directory | Description |
 | --------- | ----------- |
 | `profile/` | Organization profile README displayed on GitHub |
+| `scripts/` | Maintenance scripts (e.g. `update_release_notes.py` syncs the latest two Release Notes entries from the docs center) |
+| `CLAUDE.md` | Rules for agents working in this repository |
 
 ## Contact
 
