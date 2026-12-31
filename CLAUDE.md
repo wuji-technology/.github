@@ -1,16 +1,13 @@
 # Repository Rules
 
-## Release Notes (`profile/README.md`)
+## What’s New in `profile/README.md`
 
-- The Release Notes section shows **only the latest two** dated entries from the WUJI docs center (`https://docs.wuji.tech/docs/en/release-notes`).
-- Never hand-edit the entries between `<!-- release-notes:start -->` and `<!-- release-notes:end -->`. Update them by running:
+Keep the three most recent dated entries in sync with the [English WUJI documentation homepage](https://docs.wuji.tech/en). When the homepage lists three dates, it supplies the titles, summaries, product labels and release links. When it shows highlights for one date, the script checks the latest three dates in the public release archive, preserves existing summaries and uses the lead highlight for a new date. If history is missing or the sources disagree, it stops without writing.
 
-  ```bash
-  python3 scripts/update_release_notes.py
-  ```
+1. Run `python3 scripts/update_release_notes.py --dry-run` to preview the generated block.
+2. Run `python3 scripts/update_release_notes.py` to refresh the content between `<!-- release-notes:start -->` and `<!-- release-notes:end -->` and the date images under `images/updates/`.
+3. Check the three dates, their order and the links against the homepage. Review the README and any changed SVG files together.
 
-  The script fetches `https://docs.wuji.tech/docs/en/release-notes.md` (the Mintlify markdown endpoint of the docs page), takes the two most recent `YYYY-MM-DD` sections, and rewrites the marked block.
-- The script keeps the existing summary for dates already in the README and generates summaries for new dates from the bold lead-ins of each entry's **Release Highlights** bullets. To regenerate every summary from the docs source (for example after a docs wording fix), run `python3 scripts/update_release_notes.py --refresh`.
-- Keep the `Release Notes` pill below `<!-- release-notes:end -->` pointing to `https://docs.wuji.tech/docs/en/release-notes`.
-- When updating the section, verify the two dates are the newest on the docs page and that the README still renders correctly (the entries use `<sub>` + `<picture>` markup, one blank line between entries).
-- If the docs page structure changes and the script cannot find dated entries or highlights, fix `scripts/update_release_notes.py` rather than pasting entries by hand.
+To use a local copy of the English homepage, pass `--source /path/to/site/en/index.mdx` or the local preview URL. Links in the generated block should still lead to the public documentation.
+
+Keep the “View all release notes” link in the heading outside the generated block. If the homepage data changes format, update the script instead of editing generated entries by hand.

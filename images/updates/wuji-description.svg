@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="123" height="20" viewBox="0 0 123 20">
+<title>WUJI Description</title>
+<style>svg{color:#515151}.bg{fill:#ebebeb}@media(prefers-color-scheme:dark){svg{color:#d4d4d4}.bg{fill:#262626}}</style>
+<rect class="bg" width="123" height="20" rx="6"/>
+<svg x="6" y="3" width="14" height="14" xmlns="http://www.w3.org/2000/svg" viewBox="9446.71 375 1240 1240" fill="none">
+  <path d="M9527.44 1210.71C9527.44 1121.36 9599.87 1048.93 9689.22 1048.93H9851C9940.35 1048.93 10012.8 1121.36 10012.8 1210.71V1372.49C10012.8 1461.84 9940.35 1534.27 9851 1534.27H9689.22C9599.87 1534.27 9527.44 1461.84 9527.44 1372.49V1210.71ZM9527.44 617.515C9527.44 528.163 9599.87 455.734 9689.22 455.734H9851C9940.35 455.734 10012.8 528.163 10012.8 617.515V779.295C10012.8 868.646 9940.35 941.075 9851 941.075H9689.22C9599.87 941.075 9527.44 868.646 9527.44 779.295V617.515ZM10120.6 617.515C10120.6 528.163 10193.1 455.734 10282.4 455.734H10444.2C10533.5 455.734 10606 528.163 10606 617.515V779.295C10606 868.646 10533.5 941.075 10444.2 941.075H10282.4C10193.1 941.075 10120.6 868.646 10120.6 779.295V617.515Z" fill="currentColor" fill-opacity="0.4"/>
+  <path d="M10390.3 1156.77V1480.33M10228.5 1318.55H10552" stroke-width="98" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/>
+</svg>
+<text x="24" y="14" fill="currentColor" font-family="-apple-system,BlinkMacSystemFont,Arial,sans-serif" font-weight="500" font-size="11">WUJI Description</text>
+</svg>

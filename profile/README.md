@@ -1,99 +1,78 @@
 <div align="center">
+  <br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../images/wuji-logo-light.svg">
-    <img src="../images/wuji-logo-dark.svg" width="260" alt="WUJI Technology">
+    <img src="../images/wuji-logo-dark.svg" width="138" alt="WUJI">
   </picture>
 </div>
 <br>
 
 <p align="center">
   <strong>A World-Leading Provider of Universal Manipulation Solutions.</strong><br>
-  <sub>Wuji Tech leads in dexterous manipulation solutions — from motor to hand and data-collection, bringing dexterity to robots, accelerating physical AGI.</sub>
+  <sub>WUJI builds motors, dexterous hands, and data gloves for robotic manipulation.</sub>
 </p>
 
 <p align="center">
-  <a href="https://wuji.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-website-v2-light.svg"><img src="../images/wuji-pill-website-v2-dark.svg" width="119" height="42" alt="Website"></picture></a><a href="https://docs.wuji.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-docs-light.svg"><img src="../images/wuji-pill-docs-dark.svg" width="100" height="42" alt="Docs"></picture></a><a href="https://x.com/wuji_global"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-x-light.svg"><img src="../images/wuji-pill-x-dark.svg" width="77" height="42" alt="X"></picture></a><a href="https://youtube.com/@WUJI_TECH"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-youtube-light.svg"><img src="../images/wuji-pill-youtube-dark.svg" width="126" height="42" alt="YouTube"></picture></a><a href="https://space.bilibili.com/3546938664291159"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-bilibili-light.svg"><img src="../images/wuji-pill-bilibili-dark.svg" width="103" height="42" alt="Bilibili"></picture></a><a href="https://wuji.tech/en/cooperation"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-contact-us-v2-light.svg"><img src="../images/wuji-pill-contact-us-v2-dark.svg" width="136" height="42" alt="Contact us"></picture></a>
+  <a href="https://wuji.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-website-v2-light.svg"><img src="../images/wuji-pill-website-v2-dark.svg" width="102" height="36" alt="Website"></picture></a><a href="https://docs.wuji.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-docs-light.svg"><img src="../images/wuji-pill-docs-dark.svg" width="86" height="36" alt="Docs"></picture></a><a href="https://x.com/wuji_global"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-x-light.svg"><img src="../images/wuji-pill-x-dark.svg" width="66" height="36" alt="X"></picture></a><a href="https://youtube.com/@WUJI_TECH"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-youtube-light.svg"><img src="../images/wuji-pill-youtube-dark.svg" width="108" height="36" alt="YouTube"></picture></a><a href="https://www.linkedin.com/company/wuji-tech/home/"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-linkedin-light.svg"><img src="../images/wuji-pill-linkedin-dark.svg" width="105" height="36" alt="LinkedIn"></picture></a><a href="https://wuji.tech/en/cooperation"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-contact-us-v2-light.svg"><img src="../images/wuji-pill-contact-us-v2-dark.svg" width="117" height="36" alt="Contact us"></picture></a>
 </p>
 
-## Product Ecosystem
+### Product Ecosystem
+
+#### Hardware
 
 <table>
-  <tbody>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <a href="https://www.youtube.com/watch?v=7QYedp3ozjw">
-        <picture><source media="(prefers-color-scheme: dark)" srcset="../images/hand-light-play.png"><img src="../images/hand-dark-play.png" width="100%" alt="WUJI Hand 2"></picture>
-      </a>
-      <br>
-      <strong>WUJI Hand 2</strong><br>
-      <sub>20-DoF dexterous hand, back-drivable direct drive, FOC, MIT force control</sub><br><br>
-      <a href="https://www.wuji.tech/en/hand2"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-sm-website-v2-light.svg"><img src="../images/wuji-pill-sm-website-v2-dark.svg" width="95" height="32" alt="Website"></picture></a>&nbsp;&nbsp;<a href="https://docs.wuji.tech/docs/en/wuji-hand/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-sm-docs-light.svg"><img src="../images/wuji-pill-sm-docs-dark.svg" width="78" height="32" alt="Docs"></picture></a>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <a href="https://www.youtube.com/watch?v=NE5FytzRz_E">
-        <picture><source media="(prefers-color-scheme: dark)" srcset="../images/glove-light-play-v2.png"><img src="../images/glove-dark-play-v2.png" width="100%" alt="WUJI Glove"></picture>
-      </a>
-      <br>
-      <strong>WUJI Glove</strong><br>
-      <sub>Data glove with tactile matrix, 6-axis IMU, and finger tracking</sub><br><br>
-      <a href="https://www.wuji.tech/en/glove"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-sm-website-v2-light.svg"><img src="../images/wuji-pill-sm-website-v2-dark.svg" width="95" height="32" alt="Website"></picture></a>&nbsp;&nbsp;<a href="https://docs.wuji.tech/docs/en/wuji-glove/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-sm-docs-light.svg"><img src="../images/wuji-pill-sm-docs-dark.svg" width="78" height="32" alt="Docs"></picture></a>
-    </td>
-  </tr>
-  </tbody>
-  <tbody>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <a href="https://docs.wuji.tech/docs/en/wuji-sdk/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/sdk-dark-padded.gif"><img src="../images/sdk-light-padded.gif" width="100%" alt="WUJI SDK"></picture></a><br>
-      <strong>WUJI SDK</strong><br>
-      <sub>Python and C SDK for device discovery, streaming, recording, hand control</sub><br><br>
-      <a href="https://docs.wuji.tech/docs/en/wuji-sdk/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-sm-docs-light.svg"><img src="../images/wuji-pill-sm-docs-dark.svg" width="78" height="32" alt="Docs"></picture></a>&nbsp;&nbsp;<a href="https://github.com/wuji-technology/wuji-sdk"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-sm-repository-v2-light.svg"><img src="../images/wuji-pill-sm-repository-v2-dark.svg" width="110" height="32" alt="Repository"></picture></a>&nbsp;&nbsp;<a href="https://github.com/wuji-technology/wuji-sdk/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-sm-downloads-v2-light.svg"><img src="../images/wuji-pill-sm-downloads-v2-dark.svg" width="111" height="32" alt="Downloads"></picture></a>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <a href="https://docs.wuji.tech/docs/en/wuji-cli/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/cli-dark-padded.gif"><img src="../images/cli-light-padded.gif" width="100%" alt="WUJI CLI"></picture></a><br>
-      <strong>WUJI CLI</strong><br>
-      <sub>Command-line tool for device discovery, diagnostics, and firmware upgrade</sub><br><br>
-      <a href="https://docs.wuji.tech/docs/en/wuji-cli/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-sm-docs-light.svg"><img src="../images/wuji-pill-sm-docs-dark.svg" width="78" height="32" alt="Docs"></picture></a>&nbsp;&nbsp;<a href="https://github.com/wuji-technology/wuji-cli"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-sm-repository-v2-light.svg"><img src="../images/wuji-pill-sm-repository-v2-dark.svg" width="110" height="32" alt="Repository"></picture></a>&nbsp;&nbsp;<a href="https://github.com/wuji-technology/wuji-cli/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-sm-downloads-v2-light.svg"><img src="../images/wuji-pill-sm-downloads-v2-dark.svg" width="111" height="32" alt="Downloads"></picture></a>
-    </td>
-  </tr>
-  </tbody>
-  <tbody>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <a href="https://docs.wuji.tech/docs/en/wuji-sim/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/sim-dark-padded.gif"><img src="../images/sim-light-padded.gif" width="100%" alt="Simulation and Algorithms"></picture></a>
-      <br>
-      <strong>Simulation and Algorithms</strong><br>
-      <sub>Simulation and algorithm resources for WUJI Hand 2</sub><br><br>
-      <a href="https://docs.wuji.tech/docs/en/wuji-sim/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-sm-docs-light.svg"><img src="../images/wuji-pill-sm-docs-dark.svg" width="78" height="32" alt="Docs"></picture></a>&nbsp;&nbsp;<a href="https://github.com/wuji-technology/wuji-sim"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-sm-repository-v2-light.svg"><img src="../images/wuji-pill-sm-repository-v2-dark.svg" width="110" height="32" alt="Repository"></picture></a>&nbsp;&nbsp;<a href="https://github.com/wuji-technology/wuji-sim/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-sm-downloads-v2-light.svg"><img src="../images/wuji-pill-sm-downloads-v2-dark.svg" width="111" height="32" alt="Downloads"></picture></a>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <a href="https://github.com/wuji-technology/wuji-description"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/description-dark-padded.gif"><img src="../images/description-light-padded.gif" width="100%" alt="WUJI Description"></picture></a>
-      <br>
-      <strong>WUJI Description</strong><br>
-      <sub>URDF, MuJoCo XML (MJCF), and USD models for Wuji hands, plus STEP files and drawings for mechanical integration</sub><br><br>
-      <a href="https://github.com/wuji-technology/wuji-description"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-sm-repository-v2-light.svg"><img src="../images/wuji-pill-sm-repository-v2-dark.svg" width="110" height="32" alt="Repository"></picture></a>&nbsp;&nbsp;<a href="https://github.com/wuji-technology/wuji-description/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-sm-downloads-v2-light.svg"><img src="../images/wuji-pill-sm-downloads-v2-dark.svg" width="111" height="32" alt="Downloads"></picture></a>
-    </td>
-  </tr>
-  </tbody>
+<tbody>
+<tr><td width="423" align="center" valign="middle"><p><a href="https://docs.wuji.tech/en/videos#release-films" title="WUJI Hand 2 · Video"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/grid/hand2-dark.gif"><img width="308" src="../images/grid/hand2-light.gif" alt="WUJI Hand 2"></picture></a></p><p><strong>WUJI Hand 2</strong><br><sub>20-DoF dexterous hand</sub></p><a href="https://www.wuji.tech/en/hand2" title="WUJI Hand 2 · Website"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/website-dark.svg"><img src="../images/buttons/website-light.svg" width="85" alt="Website"></picture></a> <a href="https://docs.wuji.tech/en/wuji-hand2/v2.3/overview" title="WUJI Hand 2 · Docs"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/docs-dark.svg"><img src="../images/buttons/docs-light.svg" width="66" alt="Docs"></picture></a></td><td width="423" align="center" valign="middle"><p><a href="https://docs.wuji.tech/en/videos#release-films" title="WUJI Glove · Video"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/grid/glove-dark.gif"><img width="308" src="../images/grid/glove-light.gif" alt="WUJI Glove"></picture></a></p><p><strong>WUJI Glove</strong><br><sub>Finger tracking and touch</sub></p><a href="https://www.wuji.tech/en/glove" title="WUJI Glove · Website"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/website-dark.svg"><img src="../images/buttons/website-light.svg" width="85" alt="Website"></picture></a> <a href="https://docs.wuji.tech/en/wuji-glove/v1.3/overview" title="WUJI Glove · Docs"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/docs-dark.svg"><img src="../images/buttons/docs-light.svg" width="66" alt="Docs"></picture></a></td></tr>
+</tbody>
 </table>
 
-## Release Notes
+#### Software
+
+<table>
+<tbody>
+<tr><td width="169" align="center" valign="middle"><p><a href="https://github.com/wuji-technology/wuji-sdk" title="WUJI SDK · Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/grid/sdk-dark.gif"><img width="142" src="../images/grid/sdk-light.gif" alt="WUJI SDK"></picture></a></p><p><strong>WUJI SDK</strong><br><sub>Python and C APIs</sub></p><a href="https://docs.wuji.tech/en/wuji-sdk/latest/overview" title="WUJI SDK · Docs"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/docs-dark.svg"><img src="../images/buttons/docs-light.svg" width="35.48%" alt="Docs"></picture></a> <a href="https://github.com/wuji-technology/wuji-sdk" title="WUJI SDK · Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/repo-dark.svg"><img src="../images/buttons/repo-light.svg" width="35.48%" alt="Repository"></picture></a> <a href="https://github.com/wuji-technology/wuji-sdk/releases" title="WUJI SDK · Downloads"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/download-dark.svg"><img src="../images/buttons/download-light.svg" width="16.67%" alt="Downloads"></picture></a></td><td width="169" align="center" valign="middle"><p><a href="https://github.com/wuji-technology/wuji-cli" title="WUJI CLI · Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/grid/cli-dark.gif"><img width="142" src="../images/grid/cli-light.gif" alt="WUJI CLI"></picture></a></p><p><strong>WUJI CLI</strong><br><sub>Diagnostics and firmware</sub></p><a href="https://docs.wuji.tech/en/wuji-cli/latest/overview" title="WUJI CLI · Docs"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/docs-dark.svg"><img src="../images/buttons/docs-light.svg" width="35.48%" alt="Docs"></picture></a> <a href="https://github.com/wuji-technology/wuji-cli" title="WUJI CLI · Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/repo-dark.svg"><img src="../images/buttons/repo-light.svg" width="35.48%" alt="Repository"></picture></a> <a href="https://github.com/wuji-technology/wuji-cli/releases" title="WUJI CLI · Downloads"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/download-dark.svg"><img src="../images/buttons/download-light.svg" width="16.67%" alt="Downloads"></picture></a></td><td width="169" align="center" valign="middle"><p><a href="https://github.com/wuji-technology/wuji-sim" title="WUJI Sim · Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/grid/sim-dark.gif"><img width="142" src="../images/grid/sim-light.gif" alt="WUJI Sim"></picture></a></p><p><strong>WUJI Sim</strong><br><sub>MuJoCo and Isaac Lab</sub></p><a href="https://docs.wuji.tech/en/wuji-sim/latest/overview" title="WUJI Sim · Docs"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/docs-dark.svg"><img src="../images/buttons/docs-light.svg" width="35.48%" alt="Docs"></picture></a> <a href="https://github.com/wuji-technology/wuji-sim" title="WUJI Sim · Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/repo-dark.svg"><img src="../images/buttons/repo-light.svg" width="35.48%" alt="Repository"></picture></a> <a href="https://github.com/wuji-technology/wuji-sim/releases" title="WUJI Sim · Downloads"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/download-dark.svg"><img src="../images/buttons/download-light.svg" width="16.67%" alt="Downloads"></picture></a></td><td width="169" align="center" valign="middle"><p><a href="https://github.com/wuji-technology/wuji-description" title="WUJI Description · Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/grid/description-dark.gif"><img width="142" src="../images/grid/description-light.gif" alt="WUJI Description"></picture></a></p><p><strong>WUJI Description</strong><br><sub>URDF, MJCF, USD, STEP</sub></p><a href="https://github.com/wuji-technology/wuji-description#documentation" title="WUJI Description · Docs"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/docs-dark.svg"><img src="../images/buttons/docs-light.svg" width="35.48%" alt="Docs"></picture></a> <a href="https://github.com/wuji-technology/wuji-description" title="WUJI Description · Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/repo-dark.svg"><img src="../images/buttons/repo-light.svg" width="35.48%" alt="Repository"></picture></a> <a href="https://github.com/wuji-technology/wuji-description/releases" title="WUJI Description · Downloads"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/download-dark.svg"><img src="../images/buttons/download-light.svg" width="16.67%" alt="Downloads"></picture></a></td><td width="169" align="center" valign="middle"><p><a href="https://github.com/wuji-technology/wuji-ros2" title="ROS 2 · Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/grid/ros2-dark.gif"><img width="142" src="../images/grid/ros2-light.gif" alt="ROS 2"></picture></a></p><p><strong>ROS 2</strong><br><sub>Hand and glove drivers</sub></p><a href="https://docs.wuji.tech/en/wuji-hand2/v2.3/ros2-integration" title="ROS 2 · Hand docs"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/hand-dark.svg"><img src="../images/buttons/hand-light.svg" width="24.06%" alt="Hand docs"></picture></a> <a href="https://docs.wuji.tech/en/wuji-glove/v1.3/ros2-integration" title="ROS 2 · Glove docs"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/glove-dark.svg"><img src="../images/buttons/glove-light.svg" width="25.67%" alt="Glove docs"></picture></a> <a href="https://github.com/wuji-technology/wuji-ros2" title="ROS 2 · Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/git-dark.svg"><img src="../images/buttons/git-light.svg" width="16.58%" alt="Repository"></picture></a> <a href="https://github.com/wuji-technology/wuji-ros2/releases" title="ROS 2 · Downloads"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/download-dark.svg"><img src="../images/buttons/download-light.svg" width="16.58%" alt="Downloads"></picture></a></td></tr>
+</tbody>
+</table>
+
+#### Policy Training
+
+<table>
+<tbody>
+<tr><td width="423" align="left" valign="middle"><a href="https://github.com/wuji-technology/wuji-mjlab" title="WUJI MJLab · Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/grid/mjlab-dark.gif"><img align="left" width="139" src="../images/grid/mjlab-light.gif" alt="WUJI MJLab"></picture></a><strong>WUJI MJLab</strong><br><sub>Cube rotation and pen spinning</sub><br><br><a href="https://docs.wuji.tech/en/wuji-mjlab/latest/overview" title="WUJI MJLab · Docs"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/docs-dark.svg"><img src="../images/buttons/docs-light.svg" width="66" alt="Docs"></picture></a> <a href="https://github.com/wuji-technology/wuji-mjlab" title="WUJI MJLab · Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/repo-dark.svg"><img src="../images/buttons/repo-light.svg" width="66" alt="Repository"></picture></a> <a href="https://github.com/wuji-technology/wuji-mjlab/releases" title="WUJI MJLab · Downloads"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/download-dark.svg"><img src="../images/buttons/download-light.svg" width="31" alt="Downloads"></picture></a></td><td width="423" align="left" valign="middle"><a href="https://github.com/wuji-technology/wuji-isaaclab" title="WUJI Isaac Lab · Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/grid/isaaclab-dark.gif"><img align="left" width="139" src="../images/grid/isaaclab-light.gif" alt="WUJI Isaac Lab"></picture></a><strong>WUJI Isaac Lab</strong><br><sub>In-hand cube reorientation</sub><br><br><a href="https://docs.wuji.tech/en/wuji-isaac-lab/latest/overview" title="WUJI Isaac Lab · Docs"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/docs-dark.svg"><img src="../images/buttons/docs-light.svg" width="66" alt="Docs"></picture></a> <a href="https://github.com/wuji-technology/wuji-isaaclab" title="WUJI Isaac Lab · Repository"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/repo-dark.svg"><img src="../images/buttons/repo-light.svg" width="66" alt="Repository"></picture></a> <a href="https://github.com/wuji-technology/wuji-isaaclab/releases" title="WUJI Isaac Lab · Downloads"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/buttons/download-dark.svg"><img src="../images/buttons/download-light.svg" width="31" alt="Downloads"></picture></a></td></tr>
+</tbody>
+</table>
+
+### What’s New <a href="https://docs.wuji.tech/en/release-notes"><img align="right" src="../images/updates/view-all.svg" width="126" height="26" alt="View all release notes"></a>
 
 <!-- release-notes:start -->
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-icon-date-light.svg"><img src="../images/wuji-icon-date-dark.svg" width="14" height="14" alt=""></picture>&nbsp;&nbsp;<strong>2026-12-21</strong><br>WUJI Hand 2.3 (Beta) simulation models, automatic fault recovery, built-in CLI demos and status-light locate, and disconnect safety and Glove health alerts</sub>
-
-<sub><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-icon-date-light.svg"><img src="../images/wuji-icon-date-dark.svg" width="14" height="14" alt=""></picture>&nbsp;&nbsp;<strong>2026-12-07</strong><br>WUJI Hand 2.3 (Beta) and WUJI Glove 1.3 launches, whole-hand current scaling, Glove EMF–IMU fusion streams, device health checks and self-tests, and Glove diagnostics and tracking validation</sub>
+<div>
+<br clear="all">
+<a href="https://docs.wuji.tech/en/release-notes#2026-12-21" title="2026-12-21 · WUJI Hand 2.3 (Beta) simulation models"><picture><source media="(max-width: 790px)" srcset="../images/updates/2026-12-21-small.svg"><img align="left" src="../images/updates/2026-12-21.svg" alt="2026-12-21"></picture></a>
+<h4>WUJI Hand 2.3 (Beta) simulation models</h4>
+<p>Left- and right-hand models are now available in URDF, MJCF, and USD. Choose from Bare, Cover, and Glove variants.</p>
+<p><img src="../images/updates/wuji-hand-2.svg" height="20" alt="WUJI Hand 2"> <img src="../images/updates/wuji-glove.svg" height="20" alt="WUJI Glove"> <img src="../images/updates/wuji-sdk.svg" height="20" alt="WUJI SDK"> <img src="../images/updates/wuji-cli.svg" height="20" alt="WUJI CLI"> <img src="../images/updates/wuji-ros2.svg" height="20" alt="ROS 2"> <img src="../images/updates/wuji-description.svg" height="20" alt="WUJI Description"></p>
+<br clear="all">
+<a href="https://docs.wuji.tech/en/release-notes#2026-12-07" title="2026-12-07 · Introducing WUJI Hand 2.3 (Beta)"><picture><source media="(max-width: 790px)" srcset="../images/updates/2026-12-07-small.svg"><img align="left" src="../images/updates/2026-12-07.svg" alt="2026-12-07"></picture></a>
+<h4>Introducing WUJI Hand 2.3 (Beta)</h4>
+<p>The new hand features active palm cooling, a lighter and stronger frame, and a single connector for power and Ethernet. It also moves more smoothly at low speeds.</p>
+<p><img src="../images/updates/wuji-hand-2.svg" height="20" alt="WUJI Hand 2"> <img src="../images/updates/wuji-glove.svg" height="20" alt="WUJI Glove"> <img src="../images/updates/wuji-sdk.svg" height="20" alt="WUJI SDK"> <img src="../images/updates/wuji-cli.svg" height="20" alt="WUJI CLI"> <img src="../images/updates/wuji-ros2.svg" height="20" alt="ROS 2"> <img src="../images/updates/wuji-description.svg" height="20" alt="WUJI Description"></p>
+<br clear="all">
+<a href="https://docs.wuji.tech/en/release-notes#2026-11-23" title="2026-11-23 · MIT_V2 force-position hybrid control"><picture><source media="(max-width: 790px)" srcset="../images/updates/2026-11-23-small.svg"><img align="left" src="../images/updates/2026-11-23.svg" alt="2026-11-23"></picture></a>
+<h4>MIT_V2 force-position hybrid control</h4>
+<p>WUJI Hand 2 now supports control in joint-torque space. You can set stiffness, damping, feedforward torque, and torque limits in physical units.</p>
+<p><img src="../images/updates/wuji-hand-2--wuji-glove.svg" height="20" alt="WUJI Hand 2 · WUJI Glove"> <img src="../images/updates/wuji-sdk--wuji-cli.svg" height="20" alt="WUJI SDK · WUJI CLI"><br><img src="../images/updates/wuji-sim--toporetarget.svg" height="20" alt="WUJI Sim · TopoRetarget"> <img src="../images/updates/wuji-mjlab--wuji-isaac-lab.svg" height="20" alt="WUJI MJLab · WUJI Isaac Lab"></p>
+<br clear="all">
+</div>
 <!-- release-notes:end -->
 
-<a href="https://docs.wuji.tech/docs/en/release-notes"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-sm-release-notes-v2-light.svg"><img src="../images/wuji-pill-sm-release-notes-v2-dark.svg" width="133" height="32" alt="Release Notes"></picture></a>
+### Resources
 
-## Resources
+<a href="https://docs.wuji.tech/en/videos"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-sm-video-light.svg"><img src="../images/wuji-sm-video-dark.svg" width="82" height="32" alt="Video"></picture></a>&nbsp;&nbsp;<a href="https://docs.wuji.tech/en/resources/papers/toporetarget"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-sm-paper-light.svg"><img src="../images/wuji-sm-paper-dark.svg" width="83" height="32" alt="Paper"></picture></a>
 
-<a href="https://docs.wuji.tech/docs/en/videos"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-sm-videos-v2-light.svg"><img src="../images/wuji-pill-sm-videos-v2-dark.svg" width="88" height="32" alt="Videos"></picture></a>&nbsp;&nbsp;<a href="https://docs.wuji.tech/docs/en/resources/papers/toporetarget"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-sm-papers-v2-light.svg"><img src="../images/wuji-pill-sm-papers-v2-dark.svg" width="89" height="32" alt="Papers"></picture></a>&nbsp;&nbsp;<a href="https://docs.wuji.tech/docs/en/wuji-sim/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-sm-wuji-sim-v3-light.svg"><img src="../images/wuji-pill-sm-wuji-sim-v3-dark.svg" width="107" height="32" alt="WUJI Sim"></picture></a>&nbsp;&nbsp;<a href="https://docs.wuji.tech/docs/en/toporetarget/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-sm-toporetarget-v3-light.svg"><img src="../images/wuji-pill-sm-toporetarget-v3-dark.svg" width="126" height="32" alt="TopoRetarget"></picture></a>&nbsp;&nbsp;<a href="https://docs.wuji.tech/docs/en/wuji-mjlab/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-sm-wuji-mjlab-v3-light.svg"><img src="../images/wuji-pill-sm-wuji-mjlab-v3-dark.svg" width="123" height="32" alt="WUJI MJLab"></picture></a>&nbsp;&nbsp;<a href="https://docs.wuji.tech/docs/en/wuji-isaac-lab/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-pill-sm-wuji-isaac-lab-v3-light.svg"><img src="../images/wuji-pill-sm-wuji-isaac-lab-v3-dark.svg" width="141" height="32" alt="WUJI Isaac Lab"></picture></a>
-
-## Contact
+### Contact
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-icon-support-v2-light.svg"><img src="../images/wuji-icon-support-v2-dark.svg" width="16" height="16" alt=""></picture>&nbsp;&nbsp;<strong>Technical support</strong> — <a href="mailto:support@wuji.tech">support@wuji.tech</a> or open an issue in the relevant repo<br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-icon-sales-v2-light.svg"><img src="../images/wuji-icon-sales-v2-dark.svg" width="16" height="16" alt=""></picture>&nbsp;&nbsp;<strong>Sales &amp; partnerships</strong> — <a href="mailto:sales@wuji.tech">sales@wuji.tech</a><br>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="../images/wuji-icon-join-v2-light.svg"><img src="../images/wuji-icon-join-v2-dark.svg" width="16" height="16" alt=""></picture>&nbsp;&nbsp;<strong>Join us</strong> (social &amp; campus hiring) — <a href="https://build.wuji.tech">build.wuji.tech</a> or <a href="mailto:grow@wuji.tech">grow@wuji.tech</a>
+  <strong>Technical support</strong> — <a href="mailto:support@wuji.tech">support@wuji.tech</a> or open an issue in the relevant repo<br>
+  <strong>Sales &amp; partnerships</strong> — <a href="mailto:sales@wuji.tech">sales@wuji.tech</a><br>
+  <strong>Join us</strong> (social &amp; campus hiring) — <a href="https://build.wuji.tech">build.wuji.tech</a> or <a href="mailto:grow@wuji.tech">grow@wuji.tech</a>
 </p>
